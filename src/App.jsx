@@ -1,6 +1,6 @@
 import React from "react";
 import Navbar from "./component/navbar/Navbar";
-import Hero from "./sections/HeroBanner/Hero";
+import Hero from "./sections/heroBanner/Hero";
 import Booking from "./sections/Booking/Booking";
 import About from "./sections/aboutUs/About";
 import Rooms from "./sections/rooms/Rooms";
