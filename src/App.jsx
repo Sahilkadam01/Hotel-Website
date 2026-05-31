@@ -20,16 +20,16 @@ const App = () => {
     <Navbar/>
     
     <main>
-      <section className="hero-sec"> <Hero/></section>
-      <section className="booking-sec"><Booking/></section>
-      <section className="about-sec"><About/></section>
-      <section className="rooms-sec"><Rooms/></section>
-      <section className="gallery-sec"><Gallery/></section>
-      <section className="reviews-sec"><Reviews/></section>
-      <section className="offers-sec"><Offers/></section>
-      <section className="experience-sec"><ExperienceSection/></section>
+      <section className="hero sec"> <Hero/></section>
+      <section className="booking sec"><Booking/></section>
+      <section className="about sec"><About/></section>
+      <section className="rooms sec"><Rooms/></section>
+      <section className="gallery sec"><Gallery/></section>
+      <section className="reviews sec"><Reviews/></section>
+      <section className="offers sec"><Offers/></section>
+      <section className="experience sec"><ExperienceSection/></section>
     
-      <section className="contact-sec"><Contact/></section>
+      <section className="contact sec"><Contact/></section>
 
 
       
