@@ -33,6 +33,10 @@ body {
   border-radius: 20px;
 }
 
+.max-w-4xl {
+    padding-top: 140px;
+}
+
 section#about,section#rooms,section#gallery,section.sec footer,section#reviews
 ,section#offers,section.experience.sec section,#home,section#amenities{
 padding:90px 0px;
@@ -51,6 +55,10 @@ button{
 {
 header {
     padding:0 30px;
+}
+
+.max-w-4xl {
+    padding-top: 0px;
 }
 
   section#about,section#rooms,section#gallery,section.sec footer,section#reviews
