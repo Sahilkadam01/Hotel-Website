@@ -38,7 +38,7 @@ body {
 }
 
 section#about,section#rooms,section#gallery,section.sec footer,section#reviews
-,section#offers,section.experience.sec section,#home,section#amenities{
+,section#offers,section.experience.sec section,#home,section#amenities,#home_Page,#hotels,#exper{
 padding:90px 0px;
 }
 
@@ -62,7 +62,7 @@ header {
 }
 
   section#about,section#rooms,section#gallery,section.sec footer,section#reviews
-,section#offers,section.experience.sec section,#booking,#home,section#amenities{
+,section#offers,section.experience.sec section,#booking,#home,section#amenities,#home_Page,#hotels,#exper{
 padding:64px 30px;
 }
 }
