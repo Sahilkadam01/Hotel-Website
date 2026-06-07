@@ -17,13 +17,13 @@ import { Autoplay, Pagination } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 
-import gallery1 from "../../assets/images/gallery/img1.jpeg";
-import gallery2 from "../../assets/images/gallery/img2.jpeg";
-import gallery3 from "../../assets/images/gallery/img3.jpeg";
-import gallery4 from "../../assets/images/gallery/img4.jpeg";
-import gallery5 from "../../assets/images/gallery/img5.jpeg";
-import gallery6 from "../../assets/images/gallery/img6.jpeg";
-import gallery7 from "../../assets/images/gallery/img7.jpeg";
+import gallery1 from "../../../assets/images/gallery/img1.jpeg";
+import gallery2 from "../../../assets/images/gallery/img2.jpeg";
+import gallery3 from "../../../assets/images/gallery/img3.jpeg";
+import gallery4 from "../../../assets/images/gallery/img4.jpeg";
+import gallery5 from "../../../assets/images/gallery/img5.jpeg";
+import gallery6 from "../../../assets/images/gallery/img6.jpeg";
+import gallery7 from "../../../assets/images/gallery/img7.jpeg";
 
 
 const galleryItems = [

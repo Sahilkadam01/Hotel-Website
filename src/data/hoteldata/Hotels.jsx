@@ -1,4 +1,3 @@
-
 const hotels = [
   {
     id: 1,
@@ -7,6 +6,7 @@ const hotels = [
     image:
       "https://images.unsplash.com/photo-1566073771259-6a8506099945",
     slug: "/hotel-paradise",
+    link: "https://hotelparadise.com",
   },
   {
     id: 2,
@@ -15,6 +15,7 @@ const hotels = [
     image:
       "https://images.unsplash.com/photo-1582719508461-905c673771fd",
     slug: "/ocean-breeze",
+    link: "https://oceanbreezeresort.com",
   },
   {
     id: 3,
@@ -23,6 +24,7 @@ const hotels = [
     image:
       "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
     slug: "/royal-palace",
+    link: "https://royalpalacehotel.com",
   },
   {
     id: 4,
@@ -31,6 +33,7 @@ const hotels = [
     image:
       "https://images.unsplash.com/photo-1445019980597-93fa8acb246c",
     slug: "/grand-view",
+    link: "https://grandviewhotel.com",
   },
 ];
 

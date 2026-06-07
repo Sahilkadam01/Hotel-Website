@@ -6,13 +6,13 @@ import {
   FaUsers,
 } from "react-icons/fa";
 
-import room1 from "../../assets/images/rooms/room1.jpeg";
-import room2 from "../../assets/images/rooms/room2.jpeg";
-import room3 from "../../assets/images/rooms/room3.jpeg";
-// import room4 from "../../assets/images/rooms/room4.jpeg";
-// import room5 from "../../assets/images/rooms/room5.jpeg";
-// import room6 from "../../assets/images/rooms/room6.jpeg";
-// import room7 from "../../assets/images/rooms/room7.jpeg";
+import room1 from "../../../assets/images/rooms/room1.jpeg";
+import room2 from "../../../assets/images/rooms/room2.jpeg";
+import room3 from "../../../assets/images/rooms/room3.jpeg";
+// import room4 from "../../../assets/images/rooms/room4.jpeg";
+// import room5 from "../../../assets/images/rooms/room5.jpeg";
+// import room6 from "../../../assets/images/rooms/room6.jpeg";
+// import room7 from "../../../assets/images/rooms/room7.jpeg";
 
 
 

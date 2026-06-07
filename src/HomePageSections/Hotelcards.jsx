@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const HotelCard = ({ hotel }) => {
   return (
@@ -26,12 +27,11 @@ const HotelCard = ({ hotel }) => {
           {hotel.name}
         </h3>
 
-        <button
-          className="mt-6 text-[#D4AF37] font-medium flex items-center gap-2
-          group-hover:gap-4 transition-all"
-        >
-          Explore Hotel →
-        </button>
+        <Link to={hotel.slug}   className="mt-6 text-[#D4AF37] font-medium flex items-center gap-2 group-hover:gap-4 transition-all"
+  >
+    Explore Hotel →
+  
+</Link>
       </div>
     </motion.div>
   );

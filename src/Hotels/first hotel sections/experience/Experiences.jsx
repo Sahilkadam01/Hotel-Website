@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import experienceImg from "../../assets/images/rooms/room.jpeg";
+import experienceImg from "../../../assets/images/rooms/room.jpeg";
 
 const stats = [
   {

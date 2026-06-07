@@ -1,4 +1,6 @@
 import React from "react";
+import Hero from "../../Hotels/second hotel sections/heroBanner/Hero";
+import Contact from "../../Hotels/second hotel sections/contact/Contact";
 import Booking from "../../Hotels/second hotel sections/Booking/Booking";
 import About from "../../Hotels/second hotel sections/aboutUs/About";
 import Rooms from "../../Hotels/second hotel sections/rooms/Rooms";

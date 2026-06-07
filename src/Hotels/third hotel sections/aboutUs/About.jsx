@@ -6,9 +6,9 @@ import {
   FaStar,
 } from "react-icons/fa";
 
-import about1 from "../../assets/images/aboutSec/about1.jpeg";
-import about2 from "../../assets/images/aboutSec/about2.jpeg";
-import about3 from "../../assets/images/aboutSec/about3.jpeg";
+import about1 from "../../../assets/images/aboutSec/about1.jpeg";
+import about2 from "../../../assets/images/aboutSec/about2.jpeg";
+import about3 from "../../../assets/images/aboutSec/about3.jpeg";
 
 const stats = [
   {

@@ -1,21 +1,15 @@
 import React from "react";
-import Navbar from "./component/navbar/Navbar";
-import Home from "../src/pages/Home/Home"
-
-
+import AppRoutes from "./routers/AppRoutes";
+// import Navbar from "./component/navbar/Navbar";
+// import Home from "../src/pages/Home/Home"
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 
 const App = () => {
   return (
 
     <>
-    <Navbar/>
-    
-    <main>
-      <Home/>
-    
-      {/* <section className="contact sec"><Contact/></section> */}
-    </main>
+   <AppRoutes/>
     </>
   );
 };
