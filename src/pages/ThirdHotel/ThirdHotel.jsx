@@ -1,13 +1,13 @@
 import React from "react";
-import Hero from "../../Hotels/second hotel sections/heroBanner/Hero";
-import Contact from "../../Hotels/second hotel sections/contact/Contact";
-import Booking from "../../Hotels/second hotel sections/Booking/Booking";
-import About from "../../Hotels/second hotel sections/aboutUs/About";
-import Rooms from "../../Hotels/second hotel sections/rooms/Rooms";
-import Gallery from "../../Hotels/second hotel sections/gallery/Gallery";
-import Reviews from "../../Hotels/second hotel sections/reviews/Reviews";
-import Offers from "../../Hotels/second hotel sections/offers/Offers";
-import ExperienceSection from "../../Hotels/second hotel sections/experience/Experiences";
+import Hero from "../../Hotels/third-hotel-sections/heroBanner/Hero";
+import Contact from "../../Hotels/third-hotel-sections/contact/Contact";
+import Booking from "../../Hotels/third-hotel-sections/Booking/Booking";
+import About from "../../Hotels/third-hotel-sections/aboutUs/About";
+import Rooms from "../../Hotels/third-hotel-sections/rooms/Rooms";
+import Gallery from "../../Hotels/third-hotel-sections/gallery/Gallery";
+import Reviews from "../../Hotels/third-hotel-sections/reviews/Reviews";
+import Offers from "../../Hotels/third-hotel-sections/offers/Offers";
+import ExperienceSection from "../../Hotels/third-hotel-sections/experience/Experiences";
 
 
 const ThirdHotel = () => {
