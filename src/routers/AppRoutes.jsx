@@ -17,8 +17,6 @@ export default function AppRoutes() {
         <Route path="/ocean-breeze" element={<SecondHotel />} />
         <Route path="/royal-palace" element={<ThirdHotel />} />
         <Route path="/grand-view" element={<FourthHotel />} />
-
-
       </Route>
     </Routes>
   );

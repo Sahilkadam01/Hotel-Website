@@ -14,15 +14,17 @@ const FirstHotel = () => {
   return (
 
     <>
-      <section className="hero sec"> <Hero/></section>
-      <section className="booking sec"><Booking/></section>
-      <section className="about sec"><About/></section>
-      <section className="rooms sec"><Rooms/></section>
-      <section className="gallery sec"><Gallery/></section>
-      <section className="reviews sec"><Reviews/></section>
-      <section className="offers sec"><Offers/></section>
-      <section className="experience sec"><ExperienceSection/></section>
-      <section className="contact sec"><Contact/></section>
+   <section className="first-hotel ">
+      <div className="hero sec"> <Hero/></div>
+      <div className="booking sec"><Booking/></div>
+      <div className="about sec"><About/></div>
+      <div className="rooms sec"><Rooms/></div>
+      <div className="gallery sec"><Gallery/></div>
+      <div className="reviews sec"><Reviews/></div>
+      <div className="offers sec"><Offers/></div>
+      <div className="experience sec"><ExperienceSection/></div>
+      <div className="contact sec"><Contact/></div>
+      </section>
     </>
   );
 };
